@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>add student</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Add student</h1>
+<form method="post" action="students/add">
+<label>name</label>
+<input type="text" name="name" maxlength="100" required>
+<label>Email</label>
+<input type="text" name="email" maxlength="100" required>
+<label>course</label>
+<input type="text" name="course" maxlength="100" required>
+<label>phone </label>
+<input type="text" name="phone" maxlength="100" required>
+<button type="submit">SaveStudent</button>
+
+<a class="button-secondary" href="student">Cancel</a>
+</form>
+</div>
+</body>
+</html>
